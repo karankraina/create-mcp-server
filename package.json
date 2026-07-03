@@ -1,0 +1,31 @@
+{
+    "name": "setup-mcp-server",
+    "version": "0.1.0",
+    "type": "module",
+    "description": "Scaffold a new Model Context Protocol (MCP) server in seconds.",
+    "main": "index.js",
+    "bin": {
+        "setup-mcp-server": "./index.js"
+    },
+    "scripts": {
+        "start": "node index.js",
+        "test": "node --test 'test/**/*.test.js'"
+    },
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "cli",
+        "scaffold",
+        "init",
+        "ai",
+        "agents"
+    ],
+    "author": "Karan Raina <karanraina1996@gmail.com>",
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.6.2",
+        "commander": "^15.0.0",
+        "ora": "^9.4.1",
+        "tar": "^7.5.19"
+    }
+}
